@@ -1,1 +1,1 @@
-Placeholder
+[First Capstone Meeting Notes 12/11/15](https://github.com/Sugarsplash/ece-capstone/wiki/Home/)
