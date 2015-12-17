@@ -11,4 +11,4 @@ This device:
 * Update its algorithm each... (Day? Day/Night cycle? When rain is detected?)
 
 **MAY** -
-* Use transmit data to a cloud
+* Transmit data to the cloud
