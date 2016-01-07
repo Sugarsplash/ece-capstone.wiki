@@ -1,16 +1,40 @@
-This design:
+    1) Algorithm
 
-**MUST** -
-* Control when to turn on the water in an irrigation system
-* Use a wireless connection to transmit data
-* Use environmental sensors for collecting data
-* Use an algorithm that takes the collected data to create a watering schedule
+**MUST**
+* Use less than X (4?) inputs
+* Minimize program size to less than 64KB
+* Determine irrigation policy
 
-**SHOULD** -
-* Use as little power as possible when active
-* Update its algorithm based on rapid changes in sensor data (sudden rainfall, gusts of wind, etc.)
-* Have an app that can be used to view the collected data
+**SHOULD**
+TBD
 
-**MAY** -
-* Transmit data to the cloud
-* Use solar cells for power that can also be used for determining sunny days
+**MAY**
+TBD
+
+    2) BIB (Bluetooth integrated BIB)
+
+**MUST**
+* Receive watering instruction
+* Measure flow rate
+* Actuate
+* Report results to BLE unit
+
+**SHOULD**
+TBD
+
+**MAY**
+TBD
+
+    3) BLE/MPU
+
+**MUST**
+* Be able to acquire sensor data
+* Send water instructions to BIB
+* Have ability to receive data from water value unit
+
+**SHOULD**
+* Be re-programmable while deployed
+* Wake up (every few hours?), pull (sample the data), sleep
+
+**MAY**
+TBD
