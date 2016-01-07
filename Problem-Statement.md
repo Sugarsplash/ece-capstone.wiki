@@ -1,0 +1,1 @@
+*How do we determine the irrigation policy without using soil moisture sensors, using as few sensors as possible, in various locations and at various locales.*
