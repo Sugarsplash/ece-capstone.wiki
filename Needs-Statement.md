@@ -1,5 +1,5 @@
 
-*Irrigation policy needs to be determined and executed without measuring soil moisture as inexpensively as possible. 
+*Irrigation policy needs to be determined and executed as inexpensively as possible. 
 *
 
 
