@@ -10,33 +10,28 @@
 * Be effective in as varied environments as possible
 
 **MAY**  
-TBD  
+TBD
 
-    2) BIB (Bluetooth integrated BIB)  
+
+
+    2) Device 
 
 **MUST**  
-* Receive watering instruction  
+* Acquire sensor data 
+* Compute algorithm  
+* Actuate flow     
 * Measure flow rate  
-* Actuate  
-* Report results to BLE unit  
-
-**SHOULD**  
-TBD  
-
-**MAY**  
-TBD  
-
-    3) BLE/MPU  
-
-**MUST**  
-* Be able to acquire sensor data  
-* Send water instructions to BIB  
-* Have ability to receive data from BIB  
 
 **SHOULD**  
 * Be re-programmable while deployed  
 * Wake up (every few hours?), pull (sample the data), sleep  
 * Store sensor data
+* Use BLE for communication
+* Use a MPU comparable to the Atmel SAM3X(Arduino Due)
 
 **MAY**  
-TBD  
+* Push sensor and flow data to the cloud
+* Interact with users via Android app
+
+  
+
