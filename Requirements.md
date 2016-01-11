@@ -1,12 +1,13 @@
     1) Algorithm  
 
 **MUST**  
-* Use less than X (4?) inputs  
-* Minimize program size to less than 64KB  
+* Minimize inputs  
+* Minimize program size  
 * Determine irrigation policy  
+* Not use soil moisture
 
 **SHOULD**  
-TBD  
+* Be effective in as varied environments as possible
 
 **MAY**  
 TBD  
@@ -30,11 +31,12 @@ TBD
 **MUST**  
 * Be able to acquire sensor data  
 * Send water instructions to BIB  
-* Have ability to receive data from water value unit  
+* Have ability to receive data from BIB  
 
 **SHOULD**  
 * Be re-programmable while deployed  
 * Wake up (every few hours?), pull (sample the data), sleep  
+* Store sensor data
 
 **MAY**  
 TBD  
