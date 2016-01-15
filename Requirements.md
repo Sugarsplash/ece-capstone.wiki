@@ -23,6 +23,7 @@ TBD
 * Measure flow rate  
 * Do not activate flow during precipitation event
 * Temperature must be sensed within a degree???
+* Must know day of the year (real time clock)
 
 
 **SHOULD**  
