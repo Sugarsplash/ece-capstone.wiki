@@ -21,6 +21,9 @@ TBD
 * Compute algorithm  
 * Actuate flow     
 * Measure flow rate  
+* Do not activate flow during precipitation event
+* Temperature must be sensed within a degree???
+
 
 **SHOULD**  
 * Be re-programmable while deployed  
@@ -28,10 +31,12 @@ TBD
 * Store sensor data
 * Use BLE for communication
 * Use a MPU comparable to the Atmel SAM3X(Arduino Due)
+* Interact with users via smartphone app
+* Battery life of at least 6months
 
 **MAY**  
 * Push sensor and flow data to the cloud
-* Interact with users via Android app
+* Auto configure device
 
   
 
