@@ -17,7 +17,15 @@ In order to carry this out the device needs to:
 
 **Objective Statement**
 
-Create a device that can determine an appropriate watering schedule of an irrigation system.
+Our device is intended to provide autonomous irrigation to a site selected by user. The user will need to install and configure the device. After the installation and configuration, the device will determine the irrigation needs of the site. The device will actuate irrigation flow to the site according to the irrigation needs. 
+- Installation/Configuration:
+The device will be placed in the irrigation site and will be connected to irrigation source. The device will then be supplied location, calendar date, desired watering time, and size of site to be irrigated via smartphone app.
+
+- Determining irrigation needs
+The device will calculate extraterrestrial radiation using the current day and latitude. The device will collect daily high and low ambient air temperature. The device will calculate evapotranspiration in mm/day using extraterrestrial radiation and temperature data. 
+
+- Actuate irrigation
+The device will actuate and measure irrigation flow at the time specified by configuration until the calculated need is met.  
 
 **Requirements**
 
