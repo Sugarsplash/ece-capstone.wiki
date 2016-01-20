@@ -21,10 +21,10 @@ Our device is intended to provide autonomous irrigation to a site selected by us
 - Installation/Configuration:
 The device will be placed in the irrigation site and will be connected to irrigation source. The device will then be supplied location, calendar date, desired watering time, and size of site to be irrigated via smartphone app.
 
-- Determining irrigation needs
+- Determining irrigation needs:
 The device will calculate extraterrestrial radiation using the current day and latitude. The device will collect daily high and low ambient air temperature. The device will calculate evapotranspiration in mm/day using extraterrestrial radiation and temperature data. 
 
-- Actuate irrigation
+- Actuate irrigation:
 The device will actuate and measure irrigation flow at the time specified by configuration until the calculated need is met.  
 
 **Requirements**
