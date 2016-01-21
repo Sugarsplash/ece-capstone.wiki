@@ -31,7 +31,7 @@ The device will actuate and measure irrigation flow at the time specified by con
 
 **Requirements**
 
-    **MUST**  
+  **MUST**  
 * Minimize inputs  
 * Minimize program size  
 * Determine irrigation policy  
@@ -44,7 +44,7 @@ The device will actuate and measure irrigation flow at the time specified by con
 * Temperature must be sensed within a degree???
 * Must know day of the year (real time clock)
 
-    **SHOULD**  
+  **SHOULD**  
 * Be effective in as varied environments as possible
 * Be re-programmable while deployed  
 * Wake up (every few hours?), pull (sample the data), sleep  
@@ -54,7 +54,7 @@ The device will actuate and measure irrigation flow at the time specified by con
 * Interact with users via smartphone app
 * Battery life of at least 6 months
 
-    **MAY**  
+  **MAY**  
 * Push sensor and flow data to the cloud
 * Auto configure device
 
