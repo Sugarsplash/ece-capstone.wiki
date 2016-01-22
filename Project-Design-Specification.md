@@ -61,8 +61,9 @@ The device will actuate and measure irrigation flow at the time specified by con
 **Functionality**
 
 * The device will have a temperature sensor to record the ambient temperature throughout the day.
-* The device will have a flow sensor to determine the amount of water being delivered.
-* The device will have 
+* The device will have a solenoid valve to deliver the water when activated.
+* The device will have a flow sensor to help determine the amount of water being delivered.
+* The device will have a rain drop sensor to check for precipitation events.
 
 **Economic**
 
