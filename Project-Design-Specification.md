@@ -71,7 +71,8 @@ The device will actuate and measure irrigation flow at the time specified by con
 
 **Energy**
 
-
+* Power consumption TBD (both low and peak power consumption).
+* The device will operate off of 1 CR123A battery and the solenoid valve will run off of a solid state relay in the area.
 
 **Health & Safety**
 
