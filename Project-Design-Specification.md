@@ -92,7 +92,8 @@ The device could potentially use rechargeable batteries, though the battery life
 
 **Manufacturability**
 
-
+* The device will use various passive components and the BL600 module.
+* The device will have a sealed, weather-resistant case made of acrylic.
 
 **Operational**
 
