@@ -103,7 +103,8 @@ The device could potentially use rechargeable batteries, though the battery life
 
 **Reliability & Availability**
 
-
+* The device will be a prototype and will likely not become a commercial product (not for sale).
+* The device will work as long as the battery has a charge and none of the hardware is damaged.
 
 **Social & Culture**
 
