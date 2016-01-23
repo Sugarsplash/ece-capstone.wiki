@@ -88,7 +88,7 @@ The device could potentially use rechargeable batteries, though the battery life
 
 **Maintainability**
 
-
+* If the device ceases to function due to hardware failure, it will need to be replaced.
 
 **Manufacturability**
 
