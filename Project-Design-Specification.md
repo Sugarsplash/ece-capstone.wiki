@@ -120,4 +120,4 @@ N/A
 * The device's associated Android app will display various types of data after activation (temperature low/high, precipitation event, etc.).
 
 **Documentation**
-
+* The device will have a document displaying how to initially turn it on and a description of how to download and use its associated Android app.
