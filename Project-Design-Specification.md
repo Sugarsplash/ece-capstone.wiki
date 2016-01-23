@@ -112,11 +112,12 @@ The device could potentially use rechargeable batteries, though the battery life
 
 **Political**
 
-
+N/A
 
 **Usability**
 
-
+* The device will have a power switch to turn on the device.
+* The device's associated Android app will display various types of data after activation (temperature low/high, precipitation event, etc.).
 
 **Documentation**
 
