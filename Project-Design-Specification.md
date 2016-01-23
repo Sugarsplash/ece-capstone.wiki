@@ -67,7 +67,7 @@ The device will actuate and measure irrigation flow at the time specified by con
 
 **Economic**
 
-
+* The device will have a Cost of Ownership equal to the price of replacing a CR123A battery for the BL600 module.
 
 **Energy**
 
