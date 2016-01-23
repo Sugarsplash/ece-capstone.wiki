@@ -80,11 +80,11 @@ The device will actuate and measure irrigation flow at the time specified by con
 
 **Legal**
 
-
+N/A
 
 **Environmental**
 
-
+The device could potentially use rechargeable batteries, though the battery life of the regular battery is already quite long due the device's small power footprint.
 
 **Maintainability**
 
