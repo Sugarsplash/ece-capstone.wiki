@@ -108,7 +108,7 @@ The device could potentially use rechargeable batteries, though the battery life
 
 **Social & Culture**
 
-
+* The device will have an Android app associated with it. This app will only be available in English.
 
 **Political**
 
