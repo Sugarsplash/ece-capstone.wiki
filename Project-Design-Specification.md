@@ -97,7 +97,9 @@ The device could potentially use rechargeable batteries, though the battery life
 
 **Operational**
 
-
+* The device will be intended for outdoor use when determining the algorithm for watering a field.
+* The device could be used inside indoor areas such as a greenhouse.
+* The device will be weather-resistant due to the acrylic casing. The device will not be drop resistant.
 
 **Reliability & Availability**
 
