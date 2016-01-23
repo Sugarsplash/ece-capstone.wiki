@@ -76,7 +76,7 @@ The device will actuate and measure irrigation flow at the time specified by con
 
 **Health & Safety**
 
-
+* The device will be enclosed within a sealed, weather-resistant case. This enclosure should never be opened during raining periods when outside.
 
 **Legal**
 
