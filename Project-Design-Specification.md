@@ -73,6 +73,7 @@ The device will actuate and measure irrigation flow at the time specified by con
 
 * Power consumption TBD (both low and peak power consumption).
 * The device will operate off of 1 CR123A battery and the solenoid valve will run off of a solid state relay in the area.
+* For the instances when the solenoid doesn't have a relay with which to power itself, use another source that can provide at least 9 volts and up to 1 amp (needs at least 0.32 amps at 12 volts).
 
 **Health & Safety**
 
@@ -84,7 +85,7 @@ N/A
 
 **Environmental**
 
-The device could potentially use rechargeable batteries, though the battery life of the regular battery is already quite long due the device's small power footprint.
+* The device could potentially use rechargeable batteries, though the battery life of the regular battery is already quite long due the device's small power footprint.
 
 **Maintainability**
 
