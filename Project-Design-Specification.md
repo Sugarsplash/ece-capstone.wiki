@@ -1,8 +1,10 @@
-#Problem Identification#
+#Project Design Specification
+
+##Problem Identification##
 
 Determining effective irrigation policies for agricultural practices can improve resource management and reduce costs. Irrigation scheduling can be complex and can vary greatly depending on many environmental factors. Currently, irrigation scheduling can be labor intensive to determine and execute. 
 
-*Needs Assessment*
+##Needs Assessment##
 
 Irrigation policy needs to be determined and executed as inexpensively as possible.
 In order to carry this out the device needs to:
@@ -17,7 +19,7 @@ In order to carry this out the device needs to:
 
 
 
-*Objective Statement*
+##Objective Statement##
 
 Our device is intended to provide autonomous irrigation to a site selected by user. The user will need to install and configure the device. After the installation and configuration, the device will determine the irrigation needs of the site and determine irrigation schedule. The device will actuate irrigation flow to the site according to the irrigation needs. 
 - Installation/Configuration:
@@ -29,7 +31,7 @@ The device will calculate extraterrestrial radiation using the current day and l
 - Actuate irrigation:
 The device will actuate and measure irrigation flow at the time specified by configuration until the calculated need is met.  
 
-*Requirements*
+##Requirements##
 
 **MUST**  
 * Minimize inputs  
