@@ -60,6 +60,8 @@ The device will actuate and measure irrigation flow at the time specified by con
 * Push sensor and flow data to the cloud
 * Auto configure device
 
+##Design Considerations##
+
 **Functionality**
 
 * The device will have a temperature sensor to record the ambient temperature throughout the day.
