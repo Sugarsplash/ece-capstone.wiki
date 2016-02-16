@@ -7,11 +7,7 @@
 * Not use soil moisture
 
 **SHOULD**  
-* Be effective in as varied environments as possible
-
-**MAY**  
-TBD
-
+* Be effective in as many environments as possible
 
 
     2) Device 
@@ -21,14 +17,14 @@ TBD
 * Compute algorithm  
 * Actuate flow     
 * Measure flow rate  
-* Do not activate flow during precipitation event
-* Temperature must be sensed within a degree???
+* Not activate flow during precipitation event
+* Temperature must be sensed within a degree
 * Must know day of the year (real time clock)
 
 
 **SHOULD**  
 * Be re-programmable while deployed  
-* Wake up (every few hours?), pull (sample the data), sleep  
+* Wake up, pull (sample the data), sleep  
 * Store sensor data
 * Use BLE for communication
 * Use a MPU comparable to the Atmel SAM3X(Arduino Due)
