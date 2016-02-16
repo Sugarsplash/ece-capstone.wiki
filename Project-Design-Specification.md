@@ -40,7 +40,7 @@ The device will actuate and measure irrigation flow at the time specified by con
 * Compute algorithm  
 * Actuate flow     
 * Measure flow rate  
-* Do not activate flow during precipitation event
+* Not activate flow during precipitation event
 * Temperature must be sensed within a degree???
 * Must know day of the year (real time clock)
 
@@ -99,7 +99,6 @@ N/A
 **Operational**
 
 * The device will be intended for outdoor use when determining the algorithm for watering a field.
-* The device could be used inside indoor areas such as a greenhouse.
 * The device will be weather-resistant due to the acrylic casing. The device will not be drop resistant.
 
 **Reliability & Availability**
@@ -110,10 +109,6 @@ N/A
 **Social & Culture**
 
 * The device will have an Android app associated with it. This app will only be available in English.
-
-**Political**
-
-N/A
 
 **Usability**
 
